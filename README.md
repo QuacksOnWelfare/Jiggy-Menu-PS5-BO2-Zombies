@@ -14,6 +14,40 @@
 
 Jiggy Menu v1.0 – PS5 Remaster is a pure remake of the classic Xbox 360 Jiggy Menu for **Black Ops 2 Zombies** on jailbroken PS5. Load it from Payload Manager, start Zombies and play. No PC and no game file edits are needed.
 
+<!-- YOUTUBE_LINK: replace with the video URL -->
+<p align="center">
+  <a href="https://www.youtube.com/@PLACEHOLDER"><img src="assets/youtube-thumbnail.png" alt="Watch the Jiggy Menu v1.0 showcase" width="100%"></a>
+</p>
+<!-- YOUTUBE_LINK: replace with the video URL -->
+<p align="center">
+  <b>Watch the Jiggy Menu v1.0 showcase</b><br><br>
+  <a href="https://www.youtube.com/@PLACEHOLDER"><img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch on YouTube"></a>
+</p>
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" colspan="2">
+      <a href="assets/screenshots/jiggy-main-menu.jpg"><img src="assets/screenshots/jiggy-main-menu.jpg" alt="Jiggy Menu v1.0 main menu in Black Ops 2 Zombies" width="100%"></a>
+      <br>
+      <sub><b>Jiggy Menu v1.0 – Main menu</b></sub>
+    </td>
+  </tr>
+  <tr>
+      <td align="center" width="50%">
+        <a href="assets/screenshots/jiggy-v1-menu-closeup.jpg"><img src="assets/screenshots/jiggy-v1-menu-closeup.jpg" alt="Close-up of the Jiggy Menu v1.0 categories" width="100%"></a>
+        <br>
+        <sub><b>Jiggy Menu v1.0 – Menu close-up</b></sub>
+      </td>
+      <td align="center" width="50%">
+        <a href="assets/screenshots/jiggy-main-mods-early-build.jpg"><img src="assets/screenshots/jiggy-main-mods-early-build.jpg" alt="Jiggy Menu Main Mods submenu with God Mode on and other mods off, from an earlier build" width="100%"></a>
+        <br>
+        <sub><b>Main Mods with ON/OFF toggles – earlier build</b></sub>
+      </td>
+  </tr>
+</table>
+
 ## Features
 
 - **20 submenus and 200+ options**, including God Mode, UFO/Noclip, Jetpack, Pack-a-Punch, all perks, modded bullets, spawnables, zombie controls and trolling.
@@ -33,10 +67,6 @@ Only the host can give or remove menu access. This applies to split-screen playe
 | VIP | `[VIP]` |
 | Admin | `[ADM]` |
 | Host | `[HOST]` |
-
-## Screenshots
-
-Coming soon.
 
 ## Controls
 

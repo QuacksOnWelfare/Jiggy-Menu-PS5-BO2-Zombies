@@ -142,7 +142,7 @@ A **Multiplayer version is coming soon!**
 
 ## Credits
 
-- The authors of the original **Xbox 360 Jiggy Menu**, which this remake is based on.
+- **JiggyMods**, creator of the original Xbox 360 Jiggy Menu that this remake is based on ([v4.2 source](https://github.com/Fuwn/jiggy), [source release thread](https://cabconmodding.com/threads/black-ops-2-jiggy-v4-3-pc-version-mod-menu-free-download.2624/)). This PS5 port is an independent fan project and is not affiliated with or endorsed by JiggyMods.
 - [ps5-payload-dev](https://github.com/ps5-payload-dev/sdk) for the PS5 payload SDK.
 - The [Zig](https://ziglang.org/) project and the developers of gsc-tool.
 - PS5 Remaster by **Airxzia**.

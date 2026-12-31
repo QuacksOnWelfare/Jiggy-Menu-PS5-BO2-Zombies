@@ -28,23 +28,28 @@ Jiggy Menu v1.0 – PS5 Remaster is a pure remake of the classic Xbox 360 Jiggy 
 
 <table align="center">
   <tr>
-    <td align="center" colspan="2">
-      <a href="assets/screenshots/jiggy-main-menu.jpg"><img src="assets/screenshots/jiggy-main-menu.jpg" alt="Jiggy Menu v1.0 main menu in Black Ops 2 Zombies" width="100%"></a>
+    <td align="center" width="50%">
+      <a href="assets/screenshots/jiggy-main-mods-god-mode.jpg"><img src="assets/screenshots/jiggy-main-mods-god-mode.jpg" alt="Jiggy Menu Main Mods with God Mode enabled beside the Pack-a-Punch machine" width="100%"></a>
       <br>
-      <sub><b>Jiggy Menu v1.0 – Main menu</b></sub>
+      <sub><b>Main Mods — God Mode enabled</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/screenshots/jiggy-main-menu-blue-purple.jpg"><img src="assets/screenshots/jiggy-main-menu-blue-purple.jpg" alt="Jiggy Menu main menu with the blue and purple theme" width="100%"></a>
+      <br>
+      <sub><b>Main menu — blue and purple theme</b></sub>
     </td>
   </tr>
   <tr>
-      <td align="center" width="50%">
-        <a href="assets/screenshots/jiggy-v1-menu-closeup.jpg"><img src="assets/screenshots/jiggy-v1-menu-closeup.jpg" alt="Close-up of the Jiggy Menu v1.0 categories" width="100%"></a>
-        <br>
-        <sub><b>Jiggy Menu v1.0 – Menu close-up</b></sub>
-      </td>
-      <td align="center" width="50%">
-        <a href="assets/screenshots/jiggy-main-mods-early-build.jpg"><img src="assets/screenshots/jiggy-main-mods-early-build.jpg" alt="Jiggy Menu Main Mods submenu with God Mode on and other mods off, from an earlier build" width="100%"></a>
-        <br>
-        <sub><b>Main Mods with ON/OFF toggles – earlier build</b></sub>
-      </td>
+    <td align="center" width="50%">
+      <a href="assets/screenshots/jiggy-main-menu-gold-theme.jpg"><img src="assets/screenshots/jiggy-main-menu-gold-theme.jpg" alt="Jiggy Menu main menu with the gold theme and Menu Settings highlighted" width="100%"></a>
+      <br>
+      <sub><b>Menu colour themes — gold theme</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/screenshots/jiggy-main-menu-town.jpg"><img src="assets/screenshots/jiggy-main-menu-town.jpg" alt="Jiggy Menu main menu overlooking Town" width="100%"></a>
+      <br>
+      <sub><b>Main menu — overlooking Town</b></sub>
+    </td>
   </tr>
 </table>
 
